@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ConectaDoa — Gestão de Doações</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <!-- WF01 - Login -->
+  <div id="tela-login" class="login-wrap">
+    <form id="form-login" class="login-card" autocomplete="on">
+      <div class="brand">
+        <span class="brand-mark">♥</span>
+        <h1>ConectaDoa</h1>
+      </div>
+      <p class="login-sub">Gestão de doações para ONGs</p>
+
+      <label>E-mail
+        <input type="email" id="login-email" required placeholder="admin@conectadoa.org" />
+      </label>
+      <label>Senha
+        <input type="password" id="login-senha" required placeholder="••••••••" />
+      </label>
+
+      <div id="login-erro" class="alerta erro oculto"></div>
+      <button type="submit" class="btn btn-primary btn-full">Entrar</button>
+
+      <p class="login-dica">
+        Demo — coordenador: <code>admin@conectadoa.org</code> / <code>admin123</code>
+      </p>
+    </form>
+  </div>
+
+  <!-- App autenticado -->
+  <div id="app" class="app oculto">
+    <aside class="sidebar">
+      <div class="brand brand-side">
+        <span class="brand-mark">♥</span>
+        <span>ConectaDoa</span>
+      </div>
+      <nav class="menu">
+        <a href="#/dashboard" data-rota="dashboard">Painel</a>
+        <a href="#/doadores" data-rota="doadores">Doadores</a>
+        <a href="#/doacoes/nova" data-rota="doacoes/nova">Registrar doação</a>
+        <a href="#/doacoes" data-rota="doacoes">Doações</a>
+        <a href="#/relatorio" data-rota="relatorio" data-coordenador>Relatório mensal</a>
+      </nav>
+      <div class="sidebar-rodape">
+        <div id="usuario-info" class="usuario-info"></div>
+        <button id="btn-sair" class="btn btn-ghost btn-full">Sair</button>
+      </div>
+    </aside>
+
+    <header class="topo">
+      <button id="btn-menu" class="btn-icon" aria-label="Menu">☰</button>
+      <span id="titulo-pagina">Painel</span>
+    </header>
+
+    <main id="conteudo" class="conteudo"></main>
+  </div>
+
+  <div id="toast" class="toast oculto"></div>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>

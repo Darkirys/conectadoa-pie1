@@ -28,3 +28,7 @@ tmp/
 _qa/
 *.tmp
 *.bak
+
+# Banco SQLite local
+backend/data/
+data/
